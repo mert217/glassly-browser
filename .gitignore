@@ -1,6 +1,6 @@
-node_modules
-dist
-release
-android
-ios
+/node_modules
+/dist
+/release
+/android
+/ios
 .DS_Store
