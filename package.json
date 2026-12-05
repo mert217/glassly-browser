@@ -1,6 +1,6 @@
 {
   "name": "glassly-browser",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Glassly Browser — glassmorphism tasarımlı, yapay zeka destekli masaüstü tarayıcı",
   "author": "Glassly <hello@glassly.biz>",
   "homepage": "https://glassly.biz",
@@ -91,6 +91,7 @@
     "deb": {
       "packageCategory": "web",
       "priority": "optional",
+      "afterInstall": "build/deb-after-install.tpl",
       "depends": [
         "libgtk-3-0",
         "libnotify4",
