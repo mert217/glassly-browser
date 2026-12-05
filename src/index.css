@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+html, body, #root { height: 100%; margin: 0; overflow: hidden; }
+body {
+  background: #0b0b14;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: system-ui, -apple-system, 'Segoe UI Variable', 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+html[data-platform='darwin'] body { background: transparent; }
+
+/* Arka plan: üzerindeki buzlu cam katmanlarının bulanıklaştıracağı renkli ışık alanı */
+.aurora {
+  position: fixed; inset: 0; z-index: -1;
+  background:
+    radial-gradient(55% 45% at 12% 8%, rgba(99, 102, 241, 0.38), transparent 62%),
+    radial-gradient(45% 45% at 92% 18%, rgba(236, 72, 153, 0.22), transparent 62%),
+    radial-gradient(60% 55% at 62% 105%, rgba(14, 165, 233, 0.26), transparent 62%),
+    #0b0b14;
+}
+html[data-platform='darwin'] .aurora { opacity: 0.6; }
+
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(28px) saturate(160%);
+  -webkit-backdrop-filter: blur(28px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+.glass-pop {
+  background: rgba(22, 22, 36, 0.92);
+  backdrop-filter: blur(30px) saturate(170%);
+  -webkit-backdrop-filter: blur(30px) saturate(170%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+}
+
+.drag { -webkit-app-region: drag; }
+.no-drag { -webkit-app-region: no-drag; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+*:focus-visible { outline: 2px solid rgba(129, 140, 248, 0.9); outline-offset: 1px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
