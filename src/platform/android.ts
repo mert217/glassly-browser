@@ -21,7 +21,7 @@ const Native = registerPlugin<GlasslyWebView>('GlasslyWebView');
 type T = Tab & { lastActive: number; opened: boolean };
 type Visit = { url: string; title: string; favicon: string | null; visits: number; ts: number };
 
-const SEARCH_URL = 'https://duckduckgo.com/?q=';
+const SEARCH_URL = 'https://yandex.com.tr/search/?text=';
 const AI_URL = 'https://ai.glassly.biz';
 const SLEEP_AFTER = 10 * 60 * 1000;
 const ZERO: Rect = { x: 0, y: 0, width: 0, height: 0 };

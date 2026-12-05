@@ -7,7 +7,7 @@ const blocker = require('./blocker');
 const DEV = !app.isPackaged && process.argv.includes('--dev');
 const DEV_URL = 'http://localhost:5173';
 const AI_URL = 'https://ai.glassly.biz';
-const SEARCH_URL = 'https://duckduckgo.com/?q=';
+const SEARCH_URL = 'https://yandex.com.tr/search/?text=';
 const PARTITION = 'persist:glassly';
 const isMac = process.platform === 'darwin';
 
