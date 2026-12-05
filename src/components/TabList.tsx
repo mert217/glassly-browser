@@ -23,7 +23,7 @@ export default function TabList({ tabs, activeId, vertical, onReorder }: Props) 
               initial={{ opacity: 0, scale: 0.92 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.92 }}
               whileDrag={{ scale: 1.03, zIndex: 20 }} transition={{ type: 'spring', stiffness: 520, damping: 38 }}
               onClick={() => g.activate(t.id)}
-              onAuxClick={(e) => { if (e.button === 1) g.close(t.id); }}
+              onAuxClick={(e: React.MouseEvent) => { if (e.button === 1) g.close(t.id); }}
               className={`group no-drag flex h-9 cursor-default items-center gap-2 rounded-xl px-2.5 transition-colors
                 ${vertical ? '' : 'min-w-[120px] max-w-[210px] flex-1'}
                 ${active ? 'bg-white/15 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)]' : 'hover:bg-white/[0.07]'}
